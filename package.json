@@ -1,5 +1,5 @@
 {
-  "name": "@liencesoft/acl-vue",
+  "name": "@lience/acl-vue",
   "version": "1.0.0",
   "description": "Controle ACL para front-end escrito em Vuejs",
   "main": "index.js",
