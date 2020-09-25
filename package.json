@@ -1,5 +1,5 @@
 {
-  "name": "@liencesoft/vue-acl",
+  "name": "@liencesoft/acl-vue",
   "version": "1.0.0",
   "description": "Controle ACL para front-end escrito em Vuejs",
   "main": "index.js",
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://bitbucket.org/lience/vue-acl.git"
+    "url": "git+https://bitbucket.org/lience/acl-vue.git"
   },
   "keywords": [
     "Vue",
@@ -16,5 +16,5 @@
   ],
   "author": "Lience Software",
   "license": "ISC",
-  "homepage": "https://bitbucket.org/lience/vue-acl#readme"
+  "homepage": "https://bitbucket.org/lience/acl-vue#readme"
 }
